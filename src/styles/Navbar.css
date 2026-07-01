@@ -1,0 +1,17 @@
+.navbar {
+  background: #1f2937;
+  color: white;
+  padding: 15px 30px;
+}
+
+.navbar h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.navbar-info {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  font-size: 18px;
+}
